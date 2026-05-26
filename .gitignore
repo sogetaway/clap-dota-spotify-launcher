@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.tools/
+*.zip
+test-output.txt
+test-error.txt
+gh-auth-status.txt
+.env
+.venv/
+venv/
